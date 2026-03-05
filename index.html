@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Advanced QR Code Scanner</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://unpkg.com/html5-qrcode"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>QR Code Scanner</h1>
+
+<p class="subtitle">
+Scan QR codes using your camera or upload an image
+</p>
+
+<!-- CAMERA SCANNER -->
+<div id="reader"></div>
+
+<!-- RESULT SECTION -->
+<div class="result-box">
+
+<h3>Scan Result</h3>
+
+<p id="result">No QR code detected</p>
+
+<button id="copyBtn">Copy Result</button>
+
+<button id="openBtn">Open Link</button>
+
+</div>
+
+<!-- IMAGE UPLOAD -->
+<div class="upload-section">
+
+<h3>Scan From Image</h3>
+
+<input type="file" id="qrImage" accept="image/*">
+
+</div>
+
+<!-- HISTORY -->
+<div class="history-section">
+
+<h3>Scan History</h3>
+
+<ul id="historyList"></ul>
+
+<button id="downloadHistory">Download History</button>
+
+<button id="clearHistory">Clear History</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
